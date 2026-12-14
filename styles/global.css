@@ -1,0 +1,84 @@
+* {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --font-display: "Dela Gothic One", sans-serif;
+    --font-body: "Hanken Grotesk", sans-serif;
+    --font-hand: "Caveat", cursive;
+
+    --hero-size: 150px;
+    --h1-size: 96px;
+    --h2-size: 56px;
+    --h3-size: 24px;
+    --price-size: 20px;
+    --body-large-size: 20px;
+    --body-default-size: 16px;
+    --note-size: 30px;
+    --caption-size: 14px;
+    --button-size: 16px;
+    --overline-size: 20px;
+
+    --action-primary-color: #E8474C;
+    --action-primary-hover-color: #C23035;
+    --action-secondary-color: #1E1E22;
+    --action-secondary-hover-color: #3A3A40;
+    --action-on-brand-color: #F6EDE4;
+
+    --bg-canvas-color: #F6EDE4;
+    --bg-surface-color: #E9DCCF;
+    --bg-card-color: #F6EDE4;
+    --bg-dark-color: #1E1E22;
+    --bg-brand-color: #E8474C;
+
+    --text-primary-color: #1E1E22;
+    --text-secondary-color: #3A3A40;
+    --text-inverse-color: #F6EDE4;
+    --text-accent-color: #E8474C;
+    --text-error-color: #C23035;
+
+    --border-default-color: #1E1E22;
+    --border-subtle-color: #E9DCCF;
+    --border-accent-color: #E8474C;
+    --border-focus-color: #FFA98B;
+    --border-error-color: #C23035;
+
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-primary-color);
+    background-color: var(--bg-canvas-color);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-display);
+    line-height: 105%;
+}
+
+h1{
+    font-size: var(--h1-size);
+}
+h2{
+    font-size: var(--h2-size);
+}
+h3{
+    font-size: var(--h3-size);
+}
+
+.btn {
+    display: inline-flex;
+    height: 48px;
+    padding: 8px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
