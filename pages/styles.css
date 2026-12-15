@@ -1,0 +1,29 @@
+.header {
+    display: flex;
+    padding: 40px 0;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--bg-brand-color);
+}
+
+.header__logo {
+    color: var(--text-inverse-color);
+    font-family: var(--font-display);
+    font-size: var(--h3-size);
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-list__item {
+    color: var(--text-inverse-color);
+    font-weight: var(--font-weight-medium);
+    transition: transform 0.6s ease-in-out;
+}
+
+.nav-list__item:hover {
+    transform: scale(1.04);
+}
