@@ -27,3 +27,84 @@
 .nav-list__item:hover {
     transform: scale(1.04);
 }
+
+.hero {
+    background-color: var(--bg-brand-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero__background {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 700px;
+    font-family: var(--font-display);
+    color: #C23035;
+    z-index: 0;
+    inset: 0;
+    position: absolute;
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+    z-index: 1;
+    position: relative;
+}
+
+.hero__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero__overline {
+    color: var(--text-inverse-color);
+    letter-spacing: 2px;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--overline-size);
+}
+
+.hero__title {
+    font-size: var(--hero-size);
+    line-height: 0.7;
+}
+
+.hero__container-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.hero__media {
+    position: relative;
+    margin: 0;
+}
+
+.hero__media-arrow {
+    position: absolute;
+    left: 17%;
+    bottom: 30%;
+    z-index: 2;
+}
+
+.hero__caption {
+    color: var(--text-inverse-color);
+    font-family: var(--font-hand);
+    font-size: var(--note-size);
+    position: absolute;
+    left: 13%;
+    bottom: 30%;
+    z-index: 3;
+}
+
+.hero__hashi {
+    left: 8px;
+    top: 74px;
+    position: absolute;
+}
