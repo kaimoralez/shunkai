@@ -25,11 +25,17 @@
     --button-size: 16px;
     --overline-size: 20px;
 
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
     --action-primary-color: #E8474C;
     --action-primary-hover-color: #C23035;
     --action-secondary-color: #1E1E22;
     --action-secondary-hover-color: #3A3A40;
     --action-on-brand-color: #F6EDE4;
+    --action-on-brand-color-hover: #E9DCCF;
 
     --bg-canvas-color: #F6EDE4;
     --bg-surface-color: #E9DCCF;
@@ -64,13 +70,15 @@ h3 {
     line-height: 105%;
 }
 
-h1{
+h1 {
     font-size: var(--h1-size);
 }
-h2{
+
+h2 {
     font-size: var(--h2-size);
 }
-h3{
+
+h3 {
     font-size: var(--h3-size);
 }
 
@@ -81,4 +89,45 @@ h3{
     justify-content: center;
     align-items: center;
     gap: 10px;
+    border-radius: 999px;
+    font-family: var(--font-body);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--button-size);
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out,background-color 0.3s ease-in-out;
+    color: var(--text-inverse-color);
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--border-focus-color);
+    outline-offset: 2px; 
+}
+
+.btn--primary {
+    background-color: var(--action-primary-color);
+}
+
+.btn--primary:hover {
+    background-color: var(--action-primary-hover-color);
+}
+
+.btn--secondary {
+    background-color: var(--action-secondary-color);
+}
+
+.btn--secondary:hover {
+    background-color: var(--action-secondary-hover-color);
+}
+
+.btn--tertiary {
+    background-color: var(--action-on-brand-color);
+    color: var(--text-primary-color);
+}
+
+.btn--tertiary:hover {
+    background-color: var(--action-on-brand-color-hover);
 }
