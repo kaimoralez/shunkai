@@ -83,7 +83,11 @@
 
 .hero__media {
     position: relative;
-    margin: 0;
+    margin: 0 0 -46px;
+}
+
+.hero__media img {
+    display: block;
 }
 
 .hero__media-arrow {
