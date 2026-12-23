@@ -27,40 +27,42 @@
 <body>
 
     <header class="header">
-        <p class="header__logo" aria-hidden="true">SHUNKAI <span class="header__logo-accent">旬海</span></p>
+        <div class="header__container">
+            <p class="header__logo" aria-hidden="true">SHUNKAI <span class="header__logo-accent">旬海</span></p>
 
-        <nav aria-label="Main menu">
-            <ul class="nav-list">
-                <li class="nav-list__item"><a href="#">Início</a></li>
-                <li class="nav-list__item"><a href="#a-casa">A casa</a></li>
-                <li class="nav-list__item"><a href="#cardapio">Cardápio</a></li>
-                <li class="nav-list__item"><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+            <nav aria-label="Main menu">
+                <ul class="nav-list">
+                    <li class="nav-list__item"><a href="#">Início</a></li>
+                    <li class="nav-list__item"><a href="#a-casa">A casa</a></li>
+                    <li class="nav-list__item"><a href="#cardapio">Cardápio</a></li>
+                    <li class="nav-list__item"><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
 
-        <button class="btn btn--tertiary header__cta">Reservar</button>
+            <a href="#contato" class="btn btn--tertiary header__cta">Reservar</a>
+        </div>
     </header>
 
     <main>
         <section class="hero">
-            <span class="hero__background">旬海</span>
             <div class="hero__container">
                 <div class="hero__header">
                     <p class="hero__overline">AUTÊNTICA CULINÁRIA JAPONESA</p>
                     <h1 class="hero__title">SHUNKAI</h1>
                 </div>
                 <div class="hero__container-buttons">
-                    <a href="#" class="btn btn--secondary">Ver cardápio</a>
-                    <a href="#" class="btn btn--tertiary">Reservar mesa</a>
+                    <a href="#cardapio" class="btn btn--secondary">Ver cardápio</a>
+                    <a href="#contato" class="btn btn--tertiary">Reservar mesa</a>
                 </div>
 
                 <figure class="hero__media">
-                    <img src="./assets/img/food.png" alt="tigela com fatias de salmão fresco, gengibre e arroz">
+                    <span class="hero__background">旬海</span>
+                    <img class="hero__food" src="./assets/img/food.png" alt="tigela com fatias de salmão fresco, gengibre e arroz">
                     <figcaption class="hero__caption">pescado hoje</figcaption>
                     <img class="hero__media-arrow" src="./assets/img/arrow.svg" alt="">
+                    <img class="hero__hashi" src="./assets/img/hashi.png" alt="">
                 </figure>
             </div>
-            <img class="hero__hashi" src="./assets/img/hashi.png" alt="">
         </section>
 
         <section class="marquee" aria-label="Destaques da casa">
