@@ -40,8 +40,41 @@
             </nav>
 
             <a href="#contato" class="btn btn--tertiary header__cta">Reservar</a>
+
+            <button class="header__menu-toggle" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="mobile-menu" type="button"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    aria-hidden="true">
+                    <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg></button>
         </div>
     </header>
+
+    <div class="mobile-drop"></div>
+    <aside id="mobile-menu" class="mobile-drawer" aria-hidden="true">
+        <button type="button" class="mobile-drawer__close" aria-label="Fechar menu"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg></button>
+        <div class="mobile-drawer__body">
+            <nav aria-label="Menu mobile">
+                <ul class="mobile-drawer__list">
+                    <li class="mobile-drawer__link"><a href="#">Início</a></li>
+                    <li class="mobile-drawer__link"><a href="#cardapio">Cardápio</a></li>
+                    <li class="mobile-drawer__link"><a href="#a-casa">A casa</a></li>
+                    <li class="mobile-drawer__link"><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="#contato" class="btn btn--sm btn--primary">Reservar mesa</a>
+        </div>
+        <div class="mobile-drawer__footer">
+            <p class="mobile-drawer__info">Pinheiros, SP · Ter a Dom</p>
+            <div class="mobile-drawer__social">
+                <a href="#"><img src="assets/img/whatsapp-black.svg" alt=""></a>
+                <a href="#"><img src="assets/img/instagram-black.svg" alt=""></a>
+            </div>
+        </div>
+    </aside>
+
 
     <main>
         <section class="hero">
@@ -57,7 +90,8 @@
 
                 <figure class="hero__media">
                     <span class="hero__background">旬海</span>
-                    <img class="hero__food" src="./assets/img/food.png" alt="tigela com fatias de salmão fresco, gengibre e arroz">
+                    <img class="hero__food" src="./assets/img/food.png"
+                        alt="tigela com fatias de salmão fresco, gengibre e arroz">
                     <figcaption class="hero__caption">pescado hoje</figcaption>
                     <img class="hero__media-arrow" src="./assets/img/arrow.svg" alt="">
                     <img class="hero__hashi" src="./assets/img/hashi.png" alt="">
