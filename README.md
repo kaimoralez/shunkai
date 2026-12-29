@@ -59,6 +59,8 @@ O processo completo de criação — incluindo *Brainstorm & Wireframe*, *Styleg
 - **Metodologia BEM** para nomenclatura previsível e escalável de classes.
 - **Acessibilidade:** atributos `aria-label`, `aria-labelledby`, `aria-hidden`, estados `:focus-visible` e suporte a `prefers-reduced-motion`.
 - **Git & Versionamento:** commits semânticos (*Conventional Commits*) por etapa e seção.
+- **JavaScript (ES6+):** estado de scroll do Header + Menu Drawer Mobile acessível com suporte a teclado Esc
+- **Design Responsivo**: Desktop & Mobile
 
 ---
 
@@ -73,18 +75,22 @@ Shunkai/
 │       ├── arrow.svg
 │       ├── balcao-shunkai.png
 │       ├── favorite-arrow.svg
+│       ├── favorite-arrow-mobile.svg
 │       ├── food.png
 │       ├── hashi.png
 │       ├── instagram.svg
+│       ├── instagram-black.svg
 │       ├── sashimi-estacao.png
 │       ├── uramaki-ebi-crispy.png
 │       ├── vieira-concha.png
-│       └── whatsapp.svg
-├── pages/
-│   ├── index.html
-│   └── styles.css
+│       ├── whatsapp.svg
+│       └── whatsapp-black.svg
+├── scripts/
+│   └── main.js
 ├── styles/
-│   └── global.css
+│   ├── global.css
+│   └── styles.css
+├── index.html
 └── README.md
 ```
 
