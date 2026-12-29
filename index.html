@@ -69,8 +69,8 @@
         <div class="mobile-drawer__footer">
             <p class="mobile-drawer__info">Pinheiros, SP · Ter a Dom</p>
             <div class="mobile-drawer__social">
-                <a href="#"><img src="assets/img/whatsapp-black.svg" alt=""></a>
-                <a href="#"><img src="assets/img/instagram-black.svg" alt=""></a>
+                <a href="#" aria-label="WhatsApp do Shunkai"><img src="assets/img/whatsapp-black.svg" alt=""></a>
+                <a href="#" aria-label="Instagram do Shunkai"><img src="assets/img/instagram-black.svg" alt=""></a>
             </div>
         </div>
     </aside>
@@ -138,7 +138,10 @@
                     <article class="dish-card dish-card--featured">
                         <div class="dish-card__favorite" aria-hidden="true">
                             <p class="dish-card__favorite-note">favorito<br>da casa</p>
-                            <img class="dish-card__favorite-arrow" src="./assets/img/favorite-arrow.svg" alt="">
+                            <picture>
+                                <source media="(max-width:900px)" srcset="./assets/img/favorite-arrow-mobile.svg">
+                                <img class="dish-card__favorite-arrow" src="./assets/img/favorite-arrow.svg" alt="">
+                            </picture>
                         </div>
                         <div class="dish-card__media">
                             <img class="dish-card__image" src="./assets/img/sashimi-estacao.png"
