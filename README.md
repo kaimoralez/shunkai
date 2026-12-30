@@ -10,6 +10,15 @@ O **Shunkai** é um projeto front-end construído do zero a partir de um Design 
 
 O foco do desenvolvimento foi manter fidelidade visual ao design, organização modular com metodologia **BEM**, reutilização de **Design Tokens** via CSS Custom Properties, boas práticas de acessibilidade e histórico limpo com **Conventional Commits**.
 
+<p align="left">
+  <a href="https://shunkai.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Ver_Site_Online-Vercel-E8474C?style=for-the-badge&logo=vercel&logoColor=white" alt="Deploy na Vercel" />
+  </a>
+  <a href="https://www.figma.com/design/fhnx0SR2ytpmMDlRKwbBjn/Shunkai?node-id=69-1112&t=QonVGGjGWgGTOhHb-0" target="_blank">
+    <img src="https://img.shields.io/badge/Protótipo_&_Design_System-Figma-1E1E22?style=for-the-badge&logo=figma&logoColor=white" alt="Protótipo no Figma" />
+  </a>
+</p>
+
 ---
 
 ## Design no Figma
@@ -106,7 +115,7 @@ Shunkai/
    ```bash
    cd shunkai
    ```
-3. Abra o arquivo `pages/index.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
+3. Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
 
 ---
 
